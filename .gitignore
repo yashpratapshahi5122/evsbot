@@ -1,0 +1,14 @@
+# Secrets (MOST IMPORTANT)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (agar use kare future me)
+venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
